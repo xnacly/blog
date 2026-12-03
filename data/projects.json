@@ -1,14 +1,19 @@
 {
     "projects": [
         {
+            "title": "purple-garden",
+            "description": "purple garden is a lean scripting language designed for performance, with aggressive optimisations, JIT compilation, fine-grained memory control, and optional garbage collection.",
+            "url": "https://github.com/xNaCly/purple-garden"
+        },
+        {
+            "title": "stinkarm",
+            "description": "ARMv7 userspace binary emulator for x86 linux systems",
+            "url": "https://github.com/xNaCly/stinkarm"
+        },
+        {
             "title": "sqleibniz",
             "description": "A static analysis tool for sql, check syntax errors as well as semantic errors on snippets or full schemata",
             "url": "https://github.com/xNaCly/sqleibniz"
-        },
-        {
-            "title": "purple-garden",
-            "description": "Lean scripting language, designed and implemented with a focus on performance and a low memory profile",
-            "url": "https://github.com/xNaCly/purple-garden"
         },
         {
             "title": "libjson",
@@ -21,34 +26,19 @@
             "url": "https://github.com/xNaCly/go-iso8601-duration"
         },
         {
-            "title": "stinkarm",
-            "description": "ARMv7 userspace binary emulator for x86 linux systems",
-            "url": "https://github.com/xNaCly/stinkarm"
-        },
-        {
-            "title": "tango8",
-            "description": "8-bit accumulator-based CPU and tooling designed for educational and hobbyist hardware projects without going insane",
-            "url": "https://github.com/xNaCly/stinkarm"
-        },
-        {
             "title": "go-fast-date",
             "description": "Go port of A Very Fast 64–Bit Date Algorithm, based on benjoffe.com/fast-date-64",
             "url": "https://github.com/xNaCly/go-fast-date"
         },
         {
-            "title": "segmented-rs",
-            "description": "A segmented list and bump allocator ripped out and ported from purple garden",
-            "url": "https://github.com/xNaCly/segmented-rs"
+            "title": "go-kagi-translate",
+            "description": "A go library for interacting with translate.kagi.com",
+            "url": "https://github.com/xNaCly/go-kagi-translate"
         },
         {
-            "title": "go-hafas",
-            "description": "A Hafas Go implementation providing qol helpers and abstractions for easier hafas interaction",
-            "url": "https://github.com/xNaCly/go-hafas"
-        },
-        {
-            "title": "regexcc",
-            "description": " Compile regular expressions to optimised C, rust and go",
-            "url": "https://github.com/xNaCly/regexcc"
+            "title": "helligkeit",
+            "description": "Control linux device brightness. (led, brightness, ddc/ci)",
+            "url": "https://github.com/xNaCly/helligkeit"
         }
     ]
 }
